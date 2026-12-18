@@ -155,6 +155,9 @@ def filter_controls(key: str, defaults) -> dict:
                                        key=f"{key}_excl")
     v["location"] = st.text_input("Location contains (comma-separated)", placeholder="Boston, NY, Remote",
                                   help="Jobs with no location, and remote jobs, are always kept.", key=f"{key}_loc")
+    v["us_only"] = st.checkbox("United States only", value=True, key=f"{key}_us",
+                               help="Drops jobs whose location is clearly outside the US. Jobs with no location, "
+                                    "or just 'Remote', are kept.")
     v["remote"] = st.checkbox("Remote only", key=f"{key}_remote")
     v["days"] = st.number_input("Posted in the last N days (0 = any)", 0, 365, defaults.days or 0,
                                 help="Jobs whose post date is unknown are kept.", key=f"{key}_days")
@@ -174,6 +177,7 @@ def apply_filters(args, v: dict) -> None:
     args.allow_senior, args.allow_student_roles = v["allow_senior"], v["allow_student"]
     args.exclude_title, args.location = cli._csv_list(v["exclude_title"]), cli._csv_list(v["location"])
     args.remote, args.days = v["remote"], int(v["days"]) or None
+    args.anywhere = not v["us_only"]
     args.llm = v["llm_model"] if v["use_llm"] else None
     args.llm_max, args.fit_rules = int(v["llm_max"]), str(FIT_RULES)
 

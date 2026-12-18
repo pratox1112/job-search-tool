@@ -10,7 +10,7 @@ job postings and returns roles that:
 1. **mention DINOv3**, and
 2. **require 3 years of experience or less**, read for someone with a **master's degree**.
 
-v1 is written and passes 260 offline tests. On 2026-12-16 the `ats` and `hn` sources ran against the live APIs
+v1 is written and passes 304 offline tests. On 2026-12-16 the `ats` and `hn` sources ran against the live APIs
 (all 7 boards responded; see Current status). `jobspy`, `gjobs`, `jsearch` and `discover` have **not** run live yet.
 Your first job is to finish Phase 0, not to add features.
 
@@ -50,7 +50,7 @@ keep it that way. Streamlit is optional: the CLI and core package never import i
 ```bash
 python -m venv .venv && .venv/Scripts/activate   # Windows; on macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-python -m pytest -q                         # expect 260 passed (the app test is skipped without streamlit)
+python -m pytest -q                         # expect 304 passed (the app test is skipped without streamlit)
 python -m dinojobs check                    # does every board in companies.txt respond?
 python -m dinojobs                          # = search: broad keywords, last 7 days, <=3 yrs, MS rules
 python -m dinojobs --mode dino --show-dropped
@@ -162,7 +162,7 @@ in its `SourceReport` and the run continues. One broken source must never kill a
 ## Current status
 
 **Done (offline-tested):**
-- All modules above; 260 tests passing. `tests/conftest.py` makes any un-mocked `get_json` call fail, so tests
+- All modules above; 304 tests passing. `tests/conftest.py` makes any un-mocked `get_json` call fail, so tests
   can't reach the network by accident.
 - `companies.txt` seeded with 7 boards that had DINOv3 or DINOv2 postings in Dec 2026:
   `greenhouse:physicsx`, `ashby:boon`, `ashby:pano-ai`, `lever:artera`, `lever:zoox`, `greenhouse:detect94`,
@@ -252,6 +252,18 @@ one Workday board). The owner approved building the Workday reader.
 - First full live run (2026-12-17): 36 companies in ~5 min, 82 roles kept. Fixed afterwards: clinical "imaging"
   titles (MRI tech, imaging operations) no longer count; faculty / professor titles are dropped; transient
   connection errors and timeouts are retried (Merck, Philips and Stanford had failed once).
+
+### US jobs only (owner request, 2026-12-18)
+
+- `Options.us_only` (default on, both searches). `dinojobs/geo.py: is_us_location()` returns True / False / None;
+  only False (clearly outside the US) is dropped, with the reason "outside the US: <location>". Empty, "Remote" and
+  bare US city names are None and stay. A multi-location job counts as US if any location is in the US.
+- Workday jobs get their country appended to the location ("HEL AA (Finland)"), because Workday often gives only
+  an internal site code.
+- Opt out: `--anywhere`, or untick "United States only" on the page.
+- Checked against the locations in the last 4 saved runs (1,061 rows): 595 US, 233 clearly foreign (Tel Aviv,
+  Hyderabad, Barcelona, Basel, ...), 233 undecided (mostly bare US cities such as Boston and Chicago, plus site codes
+  that the Workday country now resolves).
 
 ## Roadmap
 

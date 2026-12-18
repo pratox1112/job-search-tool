@@ -50,6 +50,8 @@ def _add_filter_args(p, days_default: int) -> None:
     p.add_argument("--location", type=_csv_list, default=[], metavar="PLACES",
                    help="comma-separated substrings to keep (unknown and remote locations are kept)")
     p.add_argument("--remote", action="store_true", help="only remote jobs")
+    p.add_argument("--anywhere", action="store_true",
+                   help="keep jobs outside the US too (default: drop jobs whose location is clearly outside the US)")
     p.add_argument("--days", type=int, default=days_default,
                    help="only jobs posted in the last N days, when the date is known (0 = any age)")
 
@@ -165,7 +167,8 @@ def options_from_args(args) -> Options:
     return Options(mode=getattr(args, "mode", "watch"), min_score=getattr(args, "min_score", 10), max_years=args.max_years,
                    degree=args.degree, allow_senior=args.allow_senior,
                    allow_student_roles=args.allow_student_roles, exclude_title=args.exclude_title,
-                   location=args.location, remote=args.remote, days=args.days or None)
+                   location=args.location, remote=args.remote, days=args.days or None,
+                   us_only=not args.anywhere)
 
 
 def make_refine(args):

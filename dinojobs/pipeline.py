@@ -8,6 +8,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from typing import Callable
 
+from .geo import is_us_location
 from .experience import is_senior_title, required_years, student_or_phd_title
 from .match import passes, score_text
 from .models import FetchResult, Job
@@ -40,6 +41,7 @@ class Options:
     location: list[str] = field(default_factory=list)
     remote: bool = False
     days: int | None = None
+    us_only: bool = True  # owner (2026-12-18): US jobs only; vague locations are kept
 
 
 @dataclass
@@ -99,6 +101,8 @@ def evaluate(job: Job, opts: Options, now: datetime | None = None) -> str | None
     elif job.years > opts.max_years:
         return f"requires {job.years} yrs (max {opts.max_years})"
 
+    if opts.us_only and is_us_location(job.location) is False:
+        return f"outside the US: {job.location}"
     loc_l = job.location.lower()
     if opts.remote and not (job.remote is True or "remote" in loc_l):
         return "not remote"

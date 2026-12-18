@@ -95,6 +95,9 @@ def parse_workday_detail(data: dict, company: str, base: str, site: str, now: da
     info = data.get("jobPostingInfo") or {}
     locs = [info.get("location"), *(info.get("additionalLocations") or [])]
     location = " / ".join(x for x in locs if x)
+    country = (info.get("country") or {}).get("descriptor") or ""
+    if country and country.lower() not in location.lower():
+        location = f"{location} ({country})" if location else country
     url = info.get("externalUrl") or f"{base}/en-US/{site}/details/{info.get('jobPostingId', '')}"
     return Job(source="workday", title=(info.get("title") or "").strip(), company=company, url=url,
                description=html_to_text(info.get("jobDescription")), location=location,
