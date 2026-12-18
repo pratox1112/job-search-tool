@@ -1,0 +1,47 @@
+# Company watch list: tier | company | board | careers page
+# Boards were found and checked live on 2026-12-17. "search" = the company's job system can't be read
+# directly, so the watch searches Indeed for the company's ML/CV/AI roles instead (free, less complete).
+# Board types: workday:tenant/wdN/site  oracle:host/site  eightfold:host/domain  greenhouse:slug
+#              lever:slug  ashby:slug  bamboohr:slug  recruitee:slug  search
+
+# TIER 1 (highest priority)
+1 | Mayo Clinic | oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/Mayo-US | https://jobs.mayoclinic.org
+1 | PathAI | greenhouse:pathai | https://www.pathai.com/careers
+1 | Tempus AI (incl. Paige) | workday:tempus/5/Tempus_Careers | https://www.tempus.com/careers/
+1 | Mass General Brigham | workday:massgeneralbrigham/1/MGBExternal | https://www.massgeneralbrigham.org/en/about/careers
+1 | Dana-Farber Cancer Institute | workday:danafarber/5/dana-farber | https://careers.dana-farber.org
+1 | Broad Institute | search | https://www.broadinstitute.org/careers
+1 | Proscia | bamboohr:proscia | https://proscia.com/careers/
+
+# TIER 2
+2 | Pathos AI | ashby:pathos | https://www.pathos.com/careers
+2 | ArteraAI | lever:artera | https://artera.ai/careers
+2 | Aidoc | greenhouse:aidocmedical | https://www.aidoc.com/careers/
+2 | Viz.ai | search | https://www.viz.ai/careers
+2 | Rad AI | ashby:radai | https://www.radai.com/careers
+2 | Memorial Sloan Kettering | workday:msk/108/MSKCC_Careers_Primary | https://careers.mskcc.org
+2 | AstraZeneca (incl. Modella AI) | workday:astrazeneca/3/Careers | https://careers.astrazeneca.com
+2 | Roche / Genentech | workday:roche/3/roche-ext | https://careers.roche.com
+
+# LOWER PRIORITY
+3 | Google | search | https://www.google.com/about/careers/applications/
+3 | Microsoft | eightfold:apply.careers.microsoft.com/microsoft.com | https://careers.microsoft.com
+3 | NVIDIA | workday:nvidia/5/NVIDIAExternalCareerSite | https://www.nvidia.com/en-us/about-nvidia/careers/
+3 | Ibex Medical Analytics | search | https://ibex-ai.com/careers/
+3 | Nucleai | search | https://www.nucleai.ai/careers
+3 | Aiforia | search | https://www.aiforia.com/careers
+3 | Visiopharm | search | https://visiopharm.com/careers/
+3 | Owkin | ashby:owkin | https://www.owkin.com/careers
+3 | Indica Labs | bamboohr:indicalab | https://indicalab.com/careers/
+3 | GE HealthCare | workday:gehc/5/GEHC_ExternalSite | https://careers.gehealthcare.com
+3 | Siemens Healthineers | workday:onehealthineers/3/SHSJB | https://www.siemens-healthineers.com/careers
+3 | Philips | workday:philips/3/jobs-and-careers | https://www.careers.philips.com
+3 | Hologic | search | https://careers.hologic.com
+3 | DeepHealth (RadNet) | recruitee:deephealth | https://deephealth.com/careers
+3 | Bristol Myers Squibb | workday:bristolmyerssquibb/5/BMS | https://careers.bms.com
+3 | Johnson & Johnson | workday:jj/5/JJ | https://www.careers.jnj.com
+3 | Merck | workday:msd/5/SearchJobs | https://jobs.merck.com
+3 | Novartis | workday:novartis/3/Novartis_Careers | https://www.novartis.com/careers
+3 | Stanford Medicine | oracle:careersearch.stanford.edu/CX_1 | https://careersearch.stanford.edu
+3 | Argonne National Laboratory (often requires US citizenship) | workday:argonne/1/Argonne_Careers | https://www.anl.gov/careers
+3 | Oak Ridge National Laboratory (often requires US citizenship) | search | https://jobs.ornl.gov

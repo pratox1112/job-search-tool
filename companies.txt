@@ -1,0 +1,10 @@
+# Boards to scan. One per line: ats:slug  # Company label
+# ats is greenhouse, lever, lever_eu or ashby. Add more with: python -m dinojobs add <careers or job URL>
+# Seeded Dec 2026 with boards that had DINOv3 / DINOv2 postings (those postings may have closed).
+greenhouse:physicsx                 # PhysicsX
+ashby:boon                          # Boon
+ashby:pano-ai                       # Pano AI
+lever:artera                        # Artera
+lever:zoox                          # Zoox
+greenhouse:detect94                 # Detect94
+greenhouse:darkwolfsolutions        # Dark Wolf Solutions

@@ -1,0 +1,8 @@
+requests>=2.31
+rich>=13.0
+pytest>=8.0
+python-jobspy>=1.5             # jobspy: Indeed + LinkedIn keyword search (main all-employer source); imported lazily
+
+# Optional, enable when wanted:
+# streamlit>=1.40                # local page: streamlit run app.py
+# --llm fit check needs Claude Code (the CLI or the VS Code extension), not a Python package

@@ -1,0 +1,47 @@
+{
+ "status": "OK",
+ "request_id": "trimmed",
+ "parameters": {
+  "query": "computational pathology in United States",
+  "num_pages": 1,
+  "country": "us",
+  "language": "en"
+ },
+ "data": {
+  "jobs": [
+   {
+    "job_id": "NTM0QWZtRFFGY2prdnBuRUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2RMTlZsd2JGQndjRTVmTjBOSVZtTm5XV04zUVZKRVlrNDJlbHBvWTBKb2RYWkJWa1JzV1ZCcE1VZEJiVVZ2V1RsaU1rZHNhVzlrY25OVk5pMDFZMk5RZW5Ka2EyVTJVMVJrVkdkTVZFUk9MVTk1TjBKVFluZHlWVUpsVjJkWlVrZE5kVUozYldsUFgxUjBaMHBqZWtkdlZuaEtVWGRwV21oMlNrMHdhV1pIUTJGek5ETVNGekZvVldwaExYSlhTRmxpWlRGelVWQTJUbkZFYlZGckdpSkJTRTR3UlRkSVlXUk9kRkZxZG1wbFEzVk1UeTFvUkZWUlNFbDRVR1pGVW1kbjo0NjU5ZWQ1Mw",
+    "job_title": "Associate Scientist, Post Doc Fellow- Computational Pathology & Spatial AI",
+    "employer_name": "Merck",
+    "job_publisher": "Merck Careers",
+    "job_apply_link": "https://jobs.merck.com/us/en/job/R418980/Associate-Scientist-Post-Doc-Fellow-Computational-Pathology-Spatial-AI",
+    "job_description": "Job Description\n\nPostdoctoral Research Fellow, Computational Pathology and Spatial AI\n\nWithin DAGS, our AI/ML team develops biologically grounded and interpretable machine learning methods to accelerate biomarker discovery across oncology. We are seeking a highly motivated Postdoctoral Research Fellow to develop next-generation multimodal AI approaches that integrate histopathology, transcriptomics, and spatial biology to characterize tumor microenvironment architecture and generate novel biological insights from routine H&E pathology images.\n\nWhat You'll Do:\n• Advance AI/ML methods that connect pathology images with molecular and spatial biology data.\n• Develop interpretable computational approaches to study tissue organization, tumor microenvironment biology, and disease-relevant patterns.\n• Integrate multimodal datasets to support biomarker discovery and biological hypothesis generation.\n• Collaborate with multidisciplinary teams across data science, pathology, biology, and translational research.\n• Communicate scientific findings through presentations, publications, and cross-functional discussions.\n\nEducation Requirement:\n• Must currently hold a PhD OR\n• Receive a Ph.D. no later than spring 2027\n• PhD in Computer Science, AI/ML, Computational Biology, Bioinformatics, Biomedical Engineering, Statistics, Applied Mathematics, or a related quantitative discipline.\n\nRequired Skills and Experience:\n• Computational Pathology, Deep Learning, Computer Vision, Multimodal AI, Trans",
+    "job_is_remote": false,
+    "job_posted_at": "3 days ago",
+    "job_posted_at_timestamp": 1797120000,
+    "job_posted_at_datetime_utc": "2026-12-13T00:00:00.000Z",
+    "job_location": "Massachusetts",
+    "job_city": null,
+    "job_state": "Massachusetts",
+    "job_country": "US"
+   },
+   {
+    "job_id": "R3lPSGpVNFZHSFgtR2hqdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkJvU1ZCaldXVmxUMmRGUjBGTmIwWmZiV1ZHTjBSWU56UkJkMlJxTjFGc04zbHpkRnBuUmt4aVh6Rm1VRmRNV201aVRWSkVaWFpxU2xSalRVRktaekZPVlRoMmMzcG9jbmh2VmsxUVFWcFdWMGhGVG1OTmFEWldla1k0VDJ0NmJWZGpkRE5LT1V4ZllXZHhObDlUUzFJemNtRjJTVzFpV1VwTVJtYzBkMWhoYzFZMmJWb1NGekZvVldwaExYSlhTRmxpWlRGelVWQTJUbkZFYlZGckdpSkJTRTR3UlRkSFkwTjBZVWMxUzNwT1dFcFdRMFZ2TTA5RWFUaDJNazUyYkVKMzpiOTM4MjA0ZA",
+    "job_title": "Data Scientist Computational Pathology & Multimodal AI",
+    "employer_name": "MD Anderson",
+    "job_publisher": "MD Anderson",
+    "job_apply_link": "https://jobs.mdanderson.org/search/jobdetails/data-scientist-computational-pathology--multimodal-ai/64cc1291-85bf-4e88-9745-c59f538ea19a",
+    "job_description": "The Data Scientist - Computational Pathology & Multimodal AI will develop and apply advanced artificial intelligence and machine-learning approaches to digital pathology and multimodal cancer datasets within the Immunotherapy Platform (IMT) at the James P. Allison Institute, MD Anderson Cancer Center.\n\nDr. Alejandro Jimenez-Sanchez and Dr. Sonali Jindal will provide scientific guidance, mentorship, and support in computational methodology, cancer immunotherapy, and translational research. Leveraging the complementary computational, experimental, and clinical expertise within IMT, the team is committed to fostering scientific independence, intellectual ownership, methodological innovation, and long-term professional development.\n\nThe position will focus on extracting biologically and clinically meaningful information from routine histopathology and whole-slide images, including H&E, and integrating imaging-derived representations with spatial, molecular, genomic, and clinical data to study the tumor microenvironment, mechanisms of immunotherapy response and resistance, and clinically relevant cancer phenotypes.\n\nThe Data Scientist will develop, evaluate, and adapt modern AI approaches, including deep learning, self-supervised and weakly supervised learning, multiple-instance learning, foundation models, vision-language models, and multimodal learning. The role is intended for a computational scientist capable of developing novel methodologies in addition to applying existing a",
+    "job_is_remote": false,
+    "job_posted_at": "5 days ago",
+    "job_posted_at_timestamp": 1796947200,
+    "job_posted_at_datetime_utc": "2026-12-11T00:00:00.000Z",
+    "job_location": "Houston, TX",
+    "job_city": "Houston",
+    "job_state": "Texas",
+    "job_country": "US"
+   }
+  ],
+  "cursor": "EqIECuIDQUREYldlWlFQaV9oZHUwT3Z1WVNybnp4VG4wRUR1Q2dNeUVDU3Z4ZHItUm9WSUc2aEhweVBLaU1XcmU0TWlXZnRCOFYtZU9sRlZCZlZrVC1WQjIyRHB3ZzJ4Wm9icXpSNlVMVGQ4NllzVjZZeW1JZ1pmMDAtN0ROeFRHYzMzYlctaktTN1pvMkRrdmUzZkJ1aVluNHhZYVJsS2t3czFSeGx3WXVoRElxcTBpLTlubTEyM3Q1dGJkZWgtSFNTY240S1NLMnNYWDhTWmVNMEZEb3paQ2U5cW9fb3ZEMzY1SFVMdG1JOXozaGJOY0dGWkZzVHQ2NWNaSVBFMVgyN0txSUZ3QkgxVk5vSDYtS0htQVd3UGNheTNWdDFKTV9VVTZJak1aSVE2bkg2QmdLcUx2WFhyNTlrcm9RZkpoQjVKTUY2U0dqVkl6QXUxLTZuWUtpcUJFN1hKSE1pMVBmSjNrVFY2Nm1hZUlqT3ZtRGJtN3ZTLXFnaDhBVmZJcmlWb3MxWGVqa3phV05kcmk5MXJqMnVyM0xDZVR6Z3RLaDBkcTVYNVlra1N1ZHBVemU0S2plNl9DM291dHB5OTBiRExVS3pTZ0o2Z3V3cGhSSmFLZEZ3eGE5b3Z4bkVsVDhPc1VBd2cSFzFoVWphLXJXSFliZTFzUVA2TnFEbVFrGiJBSE4wRTdIT09WeXlhWUlZeTJsZzlFZkFzanBxbjRudFV3"
+ }
+}

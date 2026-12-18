@@ -1,0 +1,12 @@
+# Extra rules for the LLM fit check (dinojobs --llm, or the checkbox on the page).
+# One rule per line, written as something a GOOD posting satisfies. Lines starting with # are ignored.
+# Built in already: accepts an MS (not PhD-only), <= max years, not senior.
+# A posting is dropped only when Claude quotes text that clearly breaks a rule; "not stated" keeps it.
+
+# Owner's rules (2026-12-17):
+Is a full-time job, not an internship, co-op, fellowship for students, or part-time student worker role.
+Does not require a security clearance (active or obtainable), US citizenship, or a green card.
+
+# Examples (remove the # to turn one on):
+# Is a hands-on machine learning or computer vision role, not data annotation, labeling, sales, recruiting or teaching.
+# Does not say it is unable to sponsor work visas.

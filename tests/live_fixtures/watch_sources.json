@@ -1,0 +1,348 @@
+{
+ "workday_list": {
+  "total": 20,
+  "jobPostings": [
+   {
+    "title": "(Staff) Senior Machine Learning Engineer",
+    "externalPath": "/job/Chicago/XMLNAME--Staff--Senior-Machine-Learning-Scientist_JR202601314",
+    "locationsText": "4 Locations",
+    "postedOn": "Posted 8 Days Ago",
+    "bulletFields": [
+     "JR202601314"
+    ]
+   },
+   {
+    "title": "Senior Scientist I, Applied Machine Learning and Generative AI, Pharma R&D",
+    "externalPath": "/job/Boston/Senior-Scientist-I--Applied-Machine-Learning-and-Generative-AI--Pharma-R-D_JR202601003",
+    "locationsText": "3 Locations",
+    "postedOn": "Posted 8 Days Ago",
+    "bulletFields": [
+     "JR202601003"
+    ]
+   },
+   {
+    "title": "Staff AI Scientist - AI Products / Life Sciences",
+    "externalPath": "/job/Chicago/Staff-AI-Scientist---AI-Products---Life-Sciences_JR202600267",
+    "locationsText": "4 Locations",
+    "postedOn": "Posted 30+ Days Ago",
+    "bulletFields": [
+     "JR202600267"
+    ]
+   }
+  ],
+  "userAuthenticated": false
+ },
+ "workday_detail": {
+  "jobPostingInfo": {
+   "id": "818df281afd5100a594821ccef9d0000",
+   "title": "(Staff) Senior Machine Learning Engineer",
+   "jobDescription": "<p style=\"text-align:left\"><span><b><span>Passionate about precision medicine and advancing the healthcare industry?</span></b></span></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\"><span><span>Recent advancements in underlying technology have finally made it possible for AI to impact clinical care in a meaningful way. Tempus&#39; proprietary platform connects an entire ecosystem of real-world evidence to deliver real-time, actionable insights to physicians, providing critical information about the right treatments for the right patients, at the right time.</span></span></p><p style=\"text-align:inherit\"></p><p><span style=\"color:#000000\">We&#39;re seeking a highly skilled and innovative <b>Staff or Senior Machine Learning Engineer </b>to join our Clinical AI Team. As a Staff/Senior Machine Learning Engineer, you&#39;ll play a crucial role in leveraging and deploying cutting-edge natural language processing models and LLMs specifically tailored for healthcare applications at scale. Your work will contribute to optimizing clinical workflows, improving clinical trial matching, and advancing medical research. This position offers an exciting opportunity to leverage the power of natural language processing and LLMs to revolutionize healthcare and make a significant impact on people&#39;s lives.</span></p><br /><p><span style=\"color:#000000\"><b>What You Will Do:</b></span></p><ul><li style=\"color:#000000 !important\"><span style=\"color:#000000\">Build and operate pro",
+   "location": "Chicago",
+   "additionalLocations": [
+    "Redwood City",
+    "Remote - USA",
+    "New York City"
+   ],
+   "postedOn": "Posted 8 Days Ago",
+   "startDate": "2026-12-09",
+   "timeType": "Full time",
+   "jobReqId": "JR202601314",
+   "jobPostingId": "XMLNAME--Staff--Senior-Machine-Learning-Scientist_JR202601314",
+   "jobPostingSiteId": "Tempus_Careers",
+   "country": {
+    "descriptor": "United States of America",
+    "id": "bc33aa3152ec42d4995f4791a106ed09"
+   },
+   "logoImage": {
+    "src": "/wday/cxs/tempus/Tempus_Careers/sidebarimage/bc3ca36138281001053694ef7a530004",
+    "alt": "Tempus Logo"
+   },
+   "canApply": true,
+   "posted": true,
+   "includeResumeParsing": true,
+   "jobRequisitionLocation": {
+    "descriptor": "Chicago",
+    "country": {
+     "descriptor": "United States of America",
+     "id": "bc33aa3152ec42d4995f4791a106ed09",
+     "alpha2Code": "US"
+    }
+   },
+   "externalUrl": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/XMLNAME--Staff--Senior-Machine-Learning-Scientist_JR202601314",
+   "questionnaireId": "aef6135d09b81001b3320645b5b60000"
+  },
+  "hiringOrganization": {
+   "name": "Tempus AI, Inc.",
+   "url": ""
+  }
+ },
+ "oracle_list": {
+  "items": [
+   {
+    "TotalJobsCount": 27,
+    "requisitionList": [
+     {
+      "Id": "202129",
+      "Title": "Treasurer",
+      "PostedDate": "2026-12-17",
+      "PostingEndDate": null,
+      "Language": "US",
+      "PrimaryLocationCountry": "US",
+      "GeographyId": 300000013027052,
+      "HotJobFlag": false,
+      "WorkplaceTypeCode": "ORA_HYBRID",
+      "JobFamily": "Finance",
+      "JobFunction": null,
+      "WorkerType": null,
+      "ContractType": null,
+      "ManagerLevel": null,
+      "JobSchedule": null,
+      "JobShift": null,
+      "JobType": null,
+      "StudyLevel": null,
+      "DomesticTravelRequired": null,
+      "InternationalTravelRequired": null,
+      "WorkDurationYears": null,
+      "WorkDurationMonths": null,
+      "WorkHours": null,
+      "WorkDays": null,
+      "LegalEmployer": null,
+      "BusinessUnit": null,
+      "Department": null,
+      "Organization": null,
+      "BusinessUnitId": 300000012969001,
+      "LegalEmployerId": 300000012970001,
+      "OrganizationId": 300000024372167,
+      "MediaThumbURL": null,
+      "ShortDescriptionStr": "Oversee the university's bondholder relations, manage and structure the debt portfolio and enhance the university's financial resources through effective liquidity and financial risk management.",
+      "PrimaryLocation": "Redwood City, CA, United States",
+      "Distance": 1797465600000.0,
+      "TrendingFlag": false,
+      "BeFirstToApplyFlag": false,
+      "Relevancy": 12.247457504272461,
+      "WorkplaceType": "Hybrid",
+      "ExternalQualificationsStr": null,
+      "ExternalResponsibilitiesStr": null
+     },
+     {
+      "Id": "202027",
+      "Title": "Research Data Analyst 2",
+      "PostedDate": "2026-12-10",
+      "PostingEndDate": null,
+      "Language": "US",
+      "PrimaryLocationCountry": "US",
+      "GeographyId": 300000013027094,
+      "HotJobFlag": false,
+      "WorkplaceTypeCode": "ORA_HYBRID",
+      "JobFamily": "Information Analytics",
+      "JobFunction": null,
+      "WorkerType": null,
+      "ContractType": null,
+      "ManagerLevel": null,
+      "JobSchedule": null,
+      "JobShift": null,
+      "JobType": null,
+      "StudyLevel": null,
+      "DomesticTravelRequired": null,
+      "InternationalTravelRequired": null,
+      "WorkDurationYears": null,
+      "WorkDurationMonths": null,
+      "WorkHours": null,
+      "WorkDays": null,
+      "LegalEmployer": null,
+      "BusinessUnit": null,
+      "Department": null,
+      "Organization": null,
+      "BusinessUnitId": 300000012969001,
+      "LegalEmployerId": 300000012970001,
+      "OrganizationId": 300000024683384,
+      "MediaThumbURL": null,
+      "ShortDescriptionStr": "Manage and analyze large amounts of information, which is typically technical or scientific in nature including creating large and complex data sets, abstracting and formatting data, importing and exporting data between files, performing statistical analysis, and preparing reports and manuscripts for publication.",
+      "PrimaryLocation": "Stanford, CA, United States",
+      "Distance": 1796860800000.0,
+      "TrendingFlag": true,
+      "BeFirstToApplyFlag": false,
+      "Relevancy": 11.10942268371582,
+      "WorkplaceType": "Hybrid",
+      "ExternalQualificationsStr": null,
+      "ExternalResponsibilitiesStr": null
+     }
+    ]
+   }
+  ]
+ },
+ "oracle_detail": {
+  "items": [
+   {
+    "Id": "202129",
+    "Title": "Treasurer",
+    "ExternalPostedStartDate": "2026-12-17T01:42:13+00:00",
+    "ExternalDescriptionStr": "<p style=\"text-align: justify;\"><span>Stanford University is a private research university in California’s San Francisco Bay Area. Founded in 1885 by Jane and Leland Stanford, the university welcomed its first students in 1891. Its founding purpose of promoting the public welfare continues to inform its work in education, research, and healthcare.</span></p><p style=\"text-align: justify;\"><span>Stanford’s seven schools span business, education, engineering, humanities and sciences, law, medicine, and sustainability. Last fall, the university enrolled 7,289 undergraduate and 10,025 graduate students. Stanford reports more than $2.3B in sponsored research revenue and 15 independent laboratories, centers, and institutes.</span></p><p style=\"text-align: justify;\"><span>Stanford's impact is evident worldwide. With net assets of over $52 billion (FY25) and an operating budget of approximately $10 billion in revenue and expense respectively (FY27), the University devotes substantial intellectual and financial resources to the betterment of humanity. These resources support a community of students, faculty, and a staff of more than 18,000 employees. As one of Silicon Valley's largest emplo",
+    "PrimaryLocation": "Redwood City, CA, United States",
+    "ExternalQualificationsStr": "",
+    "ExternalResponsibilitiesStr": "<p><strong>Core Duties</strong>:</p>\n<ul>\n<li><p>Determine staffing needs, make hiring decisions. Direct efforts\nof managers, develop those in leadership positions and ensure succession\nplanning. Provide coaching, mentoring, and manage staff\nperformance.</p></li>\n<li><p>Develop the university’s debt strategy to provide competitive\nfinancing; lead the public debt offerings; manage requests for proposals\nfrom underwriters; prepare public offering documents, negotiate\nfinancial and legal terms and present the University’s credit profile to\nrating agencies.</p></li>\n<li><p>Monitor internal debt portfolio administration and the use of\nfunds to ensure compliance with applicable regulations, liquidity\nrequirements and financial covenants.</p></li>\n<li><p>Oversee bond compliance and other programs for area of\nresponsibility, ensure proper controls, reporting and cash handling\nprocedures are consistent and in use across the university. Ensure\nprocess redesign, system implementations and internal controls are\nachieved.</p></li>\n<li><p>Ensure Treasurer operation is in compliance with applicable\nregulations; maintain appropriate controls to safeguard and steward cash\nand related assets.</p></l"
+   }
+  ]
+ },
+ "eightfold_list": {
+  "data": {
+   "count": 235,
+   "positions": [
+    {
+     "id": 1970393557049981,
+     "displayJobId": "200064359",
+     "name": "Research Intern - Machine Learning and Optimization - Redmond",
+     "locations": [
+      "United States, Washington, Redmond"
+     ],
+     "standardizedLocations": [
+      "Redmond, WA, US"
+     ],
+     "postedTs": 1793201011,
+     "solrScore": null,
+     "stars": 0,
+     "department": "Research Sciences",
+     "creationTs": 1793199961,
+     "isHot": 0,
+     "workLocationOption": "onsite",
+     "locationFlexibility": null,
+     "atsJobId": "200064359",
+     "positionUrl": "/careers/job/1970393557049981"
+    },
+    {
+     "id": 1970393557040458,
+     "displayJobId": "200061752",
+     "name": "Senior Machine Learning Engineer - RAI",
+     "locations": [
+      "United States, Washington, Redmond"
+     ],
+     "standardizedLocations": [
+      "Redmond, WA, US"
+     ],
+     "postedTs": 1794250020,
+     "solrScore": null,
+     "stars": 0,
+     "department": "Software Engineering",
+     "creationTs": 1791926451,
+     "isHot": 0,
+     "workLocationOption": "onsite",
+     "locationFlexibility": null,
+     "atsJobId": "200061752",
+     "positionUrl": "/careers/job/1970393557040458"
+    }
+   ]
+  }
+ },
+ "eightfold_detail": {
+  "data": {
+   "id": 1970393557049981,
+   "name": "Research Intern - Machine Learning and Optimization - Redmond",
+   "locations": [
+    "United States, Washington, Redmond"
+   ],
+   "postedTs": 1793201011,
+   "jobDescription": "<b>Overview</b><br><p>Research Internships at Microsoft provide a dynamic environment for research careers with a network of world-class research labs led by globally-recognized scientists and engineers, who pursue innovation in a range of scientific and technical disciplines to help solve complex challenges in diverse fields, including computing, healthcare, economics, and the environment.<br><br></p><p>The Machine Learning and Optimization (MLO) group in MSR-Redmond performs research in the intersection of optimization, machine learning and systems. Our focus right now is in combining ML technology with optimization for efficient decision-making. Example projects include training Large Language Models (LLMs) for algorithm design (e.g., natural language to integer programming, heuristic design), accelerating optimization algorithms for interactive decision dialogues and designing novel algorithms for end-to-end supply chain management. More broadly, our research draws on theoretical insights to design algorithms and machine learning solutions that operate efficiently at scale.</p><br><br><b>Responsibilities</b><br><p>Research Interns put inquiry and theory into practice. Alongside",
+   "positionUrl": "/careers/job/1970393557049981",
+   "publicUrl": "https://apply.careers.microsoft.com/careers/job/1970393557049981"
+  }
+ },
+ "bamboo_list": {
+  "meta": {
+   "totalCount": 4
+  },
+  "result": [
+   {
+    "id": "271",
+    "jobOpeningName": "Senior Software Engineer",
+    "departmentId": "18443",
+    "departmentLabel": "Technology",
+    "employmentStatusLabel": "Full-Time",
+    "employmentType": null,
+    "location": {
+     "city": "Philadelphia",
+     "state": "Pennsylvania"
+    },
+    "atsLocation": {
+     "country": null,
+     "state": null,
+     "province": null,
+     "city": null
+    },
+    "isRemote": null,
+    "locationType": "0"
+   },
+   {
+    "id": "272",
+    "jobOpeningName": "Senior Product Marketing Manager, Clinical",
+    "departmentId": "18511",
+    "departmentLabel": "Marketing",
+    "employmentStatusLabel": "Full-Time",
+    "employmentType": null,
+    "location": {
+     "city": null,
+     "state": null
+    },
+    "atsLocation": {
+     "country": "United States",
+     "state": "Pennsylvania",
+     "province": null,
+     "city": "Philadelphia"
+    },
+    "isRemote": null,
+    "locationType": "1"
+   }
+  ]
+ },
+ "bamboo_detail": {
+  "result": {
+   "jobOpening": {
+    "jobOpeningShareUrl": "https://Proscia.bamboohr.com/careers/271",
+    "jobOpeningName": "Senior Software Engineer",
+    "employmentStatusLabel": "Full-Time",
+    "location": {
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "postalCode": "19103",
+     "addressCountry": "United States"
+    },
+    "description": "<p><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt; font-weight: bold\">About Proscia</span></p>\n<p><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt\">Proscia is revolutionizing pathology, the last major frontier in healthcare to embrace digital. As a leader in pathology AI software, we are empowering pathologists and scientists to transition from traditional microscope-based workflows to digital, AI-driven approaches, unlocking new possibilities in precision medicine.</span></p>\n<p><br></p>\n<p><span style=\"font-family: arial, helvetica, sans-serif; font-size: 12pt\">The digital pathology market is experiencing explosive growth as advances in AI enable unprecedented insights into diseases like cancer. Pathology is central to medicine, and the shift to AI-powered solutions is not just modernizing workflows—it’s transforming how diseases are diagnosed, treated, and understood. Predictions for the future of pathology show a tidal wave of adoption, with experts describing the field as “poised for the next major breakthrough” in healthcare innovation.</span></p>\n<p><br></p>\n<p><span style=\"font-family: arial, helvetica, sans-serif; font-size: ",
+    "datePosted": "2026-08-19",
+    "locationType": "0"
+   }
+  }
+ },
+ "recruitee": {
+  "offers": [
+   {
+    "requirements": "<p class=\"MsoNormal\"><strong>Qualifications, Education and Experience</strong></p><ul><li><p class=\"MsoListParagraphCxSpFirst\">5+ years of relevant hands-on development, plus data and file manipulation experience.&nbsp;</p></li><li><p class=\"MsoListParagraphCxSpMiddle\">Strong hands-on experience with Microsoft SQL Server and advanced T-SQL development.&nbsp;</p></li><li><p class=\"MsoListParagraphCxSpMiddle\">Proficiency with MS SQL Server Management Studio (SSMS), T/SQL, stored procedures, complex queries, and relational database structures.&nbsp;</p></li><li><p class=\"MsoListParagraph\">Strong C# development experience, specifically building or maintaining Windows Forms (WinForms) desktop applications.&nbsp;</p></li><li><p class=\"MsoListParagraphCxSpMiddle\">Experience with Microsoft Visual ",
+    "state_name": "Massachusetts",
+    "country": "United States",
+    "company_name": "DeepHealth",
+    "published_at": "2026-12-11 17:43:29 UTC",
+    "city": "Somerville",
+    "employment_type_code": "fulltime_permanent",
+    "description": "<p class=\"MsoNormal\">DeepHealth is seeking a hands-on Healthcare Migration Engineer to join our technical team. In this role, you'll work with complex data from legacy healthcare systems, developing solutions to extract, clean, transform, and migrate information into our Radiology Information System (RIS).&nbsp; This position combines advanced Microsoft SQL Server development with C# Windows Forms application development. You'll work with unfamiliar datasets, troubleshoot data inconsistencies, and maintain and enhance an internally developed migration toolkit.&nbsp;</p><p class=\"MsoNormal\">&nbsp;</p><p class=\"MsoNormal\">We're looking for someone who enjoys solving complex technical problems, can work independently, and is comfortable managing multiple projects while collaborating with inte",
+    "careers_url": "https://deephealth.recruitee.com/o/healthcare-migration-engineer-1",
+    "remote": true,
+    "id": 2869401,
+    "title": "Healthcare Migration Engineer",
+    "location": "Remote job"
+   },
+   {
+    "requirements": "<p>Minimum Qualifications, Education and Experience</p><ul><li><p>Bachelor's degree (required).</p></li><li><p>10+ years of professional experience in healthcare technology, medical imaging, or medical device sales (required).</p></li><li><p>8+ years of quota-carrying sales experience in healthcare technology, medical imaging, or a closely related field (required).</p></li><li><p>5+ years selling ultrasound systems, ultrasound software, or ultrasound-based clinical solutions (required).</p></li><li><p>3+ years selling software, SaaS, AI, or imaging informatics solutions (required).</p></li><li><p>Experience covering a multi-state or national territory with a self-generated pipeline (required).</p></li><li><p>Demonstrated consistent attainment of assigned sales quota (required).</p></li><li",
+    "state_name": "Massachusetts",
+    "country": "United States",
+    "company_name": "DeepHealth",
+    "published_at": "2026-12-10 16:34:57 UTC",
+    "city": "Boston",
+    "employment_type_code": "fulltime_permanent",
+    "description": "<p class=\"MsoNormal\">The Ultrasound AI Specialist is a quota-carrying individual contributor and DeepHealth's national specialist for ultrasound AI, responsible for the Thyroid Suite and Breast Ultrasound Suite across both North America sales regions. The role owns the national ultrasound new-business quota. Opportunities can originate in any territory, national account, or existing DeepHealth customer, and the role works jointly with the territory and national account sellers on each one. The role owns ultrasound sales demonstrations and clinical evaluations, sells to imaging centers, radiology groups, hospitals, and health systems, and reports to the Specialist Sales Leader.</p><p class=\"MsoNormal\">&nbsp;</p><p class=\"MsoNormal\"><strong>Essential Duties and Responsibilities&nbsp;</strong",
+    "careers_url": "https://deephealth.recruitee.com/o/ultrasound-ai-specialist",
+    "remote": true,
+    "id": 2867616,
+    "title": "Ultrasound AI Specialist",
+    "location": "Remote job"
+   }
+  ]
+ }
+}
